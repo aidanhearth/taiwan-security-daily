@@ -1,0 +1,11 @@
+{
+  "maker": { "zh": "艾登承照資訊安全工作室", "en": "Aidan Hearth Cybersecurity Studio" },
+  "url": "https://daily.aidanhearth.com",
+  "code": "https://github.com/aidanhearth/taiwan-security-daily",
+  "mail": "hello@aidanhearth.com",
+  "more": {
+    "url": "https://aidanhearth.com/security-news/zh/",
+    "title": { "zh": "你們公司有什麼？勾一下", "en": "What does your office own?" },
+    "text": { "zh": "勾防火牆、NAS、網站，只剩跟你有關的，和今天要補的那一件。", "en": "Tick your firewall, NAS and website and see only what affects you (in Chinese)." }
+  }
+}
