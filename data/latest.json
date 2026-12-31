@@ -1,0 +1,442 @@
+{
+  "date": "2027-01-01",
+  "issue": 1,
+  "remember": {
+    "zh": "連結和壓縮檔，誰傳來的都先不要點。自己打開官網，或打電話問。",
+    "en": "Whoever sent it, leave the link and the zip alone. Open the official site yourself, or call and ask."
+  },
+  "items": [
+    {
+      "id": "mydata",
+      "when": "today",
+      "for": "everyone",
+      "title": {
+        "zh": "戶籍資料有沒有外流，現在查得到了。自己打網址，不要等簡訊",
+        "en": "You can now check whether your household record leaked. Type the address yourself; no text is coming"
+      },
+      "what": {
+        "zh": "有人繞過政府 MyData 平台的身分驗證，45 萬 8986 戶的戶籍資料可能被拿走，每 100 戶有 4 到 5 戶。查詢網站 12/30 開了。12/31 政府又說，會寄紙本信給受影響的人。",
+        "en": "Someone got past the identity check of MyData, the government's personal-data service. Household records of 458,986 homes, 4.6% of all households, may have been taken. The lookup site opened on 30 December. On 31 December the government added that it will post paper letters to the people affected."
+      },
+      "who": {
+        "zh": "從外面看不出來，只能查。沒用過 MyData 也查一下，外流的是戶籍資料。",
+        "en": "You cannot tell without checking. Check even if you never used MyData: what leaked is the household register."
+      },
+      "do": {
+        "zh": "早上 8 點以後，打開手機的 Safari 或 Chrome，在最上面的網址列自己打 check.moda.gov.tw，不要用搜尋找。填身分證字號、姓名，生日選民國年。",
+        "en": "After 8 am, open your browser and type check.moda.gov.tw into the address bar yourself. Do not search for it. Enter your ID number and name, and pick your birthday by ROC year (1966 is 55)."
+      },
+      "why": {
+        "zh": "騙人的會趁這幾天來。數發部說，不會用簡訊、email、通訊軟體通知，也沒有發文去調查或跟你要個資，這幾種都是假的。紙本通知信哪天寄，到 12/31 晚上還沒說。收到信覺得怪，就自己上這個網站再查一次。",
+        "en": "Expect fakes this week. The ministry says it will not text, email or message anyone, and has not written to anyone to ask for personal data: any of those is fake. It has not said when the paper notices go out. If one looks odd, check again on the site yourself."
+      },
+      "note": {
+        "zh": "12/31 晚上 9 點多我們打開看過，可以查。這個網站每天半夜 12 點到早上 8 點維護，那時候打不開是正常的。",
+        "en": "We opened the site after 9 pm on 31 December and the form was up. It closes for maintenance from midnight to 8 am every day, so if it is down then, that is normal."
+      },
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": {
+            "zh": "數發部新聞稿",
+            "en": "Ministry of Digital Affairs (Chinese)"
+          },
+          "url": "https://moda.gov.tw/press/press-releases/21940"
+        },
+        {
+          "name": {
+            "zh": "中央社：會寄紙本信",
+            "en": "CNA: paper letters (Chinese)"
+          },
+          "url": "https://www.cna.com.tw/news/aipl/202612310160.aspx"
+        },
+        {
+          "name": {
+            "zh": "中央社：沒有發公文",
+            "en": "CNA: no official letters asking for data (Chinese)"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612310276.aspx"
+        },
+        {
+          "name": {
+            "zh": "MyData 公告：查詢和維護時間",
+            "en": "MyData notice: lookup and maintenance hours (Chinese)"
+          },
+          "url": "https://mydata.nat.gov.tw/article/news/detail/3666d529-5c25-4abf-b018-653dc25061b2"
+        }
+      ]
+    },
+    {
+      "id": "taxzip",
+      "when": "today",
+      "for": "everyone",
+      "title": {
+        "zh": "LINE 傳來「2027 年最新稅務審查通告」壓縮檔，朋友傳的也不要開",
+        "en": "A LINE message with a “2027 tax review notice” zip: do not open it, even from a friend"
+      },
+      "what": {
+        "zh": "這個 .zip 裡面藏了木馬。打開以後，別人可能遠端控制你的電腦，你的 LINE 也可能自己把檔案再傳給別人。所以傳給你的，常常是認識的人。",
+        "en": "The zip hides a trojan. Open it and someone may control your computer from afar, and your LINE account may send the file on by itself. That is why it often comes from someone you know."
+      },
+      "who": {
+        "zh": "只收到、沒有打開，不代表中毒。用電腦看 LINE 的人最要小心，檔名就寫著「請電腦查閱」。還有一個檔名是「2026 年違規違紀人員稽查名單公示」。",
+        "en": "Receiving it does not mean you are infected. Mostly people who use LINE on a computer. Look for these file names: 2027年最新稅務審查通告，請電腦查閱.zip (“2027 tax review notice, please view on a computer”) and 2026年違規違紀人員稽查名單公示 (“list of staff under investigation”)."
+      },
+      "do": {
+        "zh": "不要下載。打一般電話（別用 LINE）告訴傳給你的人，他可能被盜了。下載了、還沒打開：直接刪掉。已經在電腦上打開：電腦先斷網路，用手機開 LINE 的「設定 → 我的帳號」，關掉「允許自其他裝置登入」，登出不認得的裝置，改密碼。再請懂電腦的人幫你掃毒。LINE 自己傳出去的檔案，長按看能不能收回，再告訴朋友別開。",
+        "en": "Do not download it. Phone the sender, not over LINE, and tell them their account may be hijacked. Downloaded but not opened: do not look inside, just delete it. Already opened on a computer: take that computer offline, then on your phone open LINE, go to Settings → My account, turn off “Allow login” from other devices, log out any device you do not recognise, and change your password. Have someone who knows computers scan it. Long-press any copies your account sent, unsend them if you still can, and warn those friends."
+      },
+      "why": {
+        "zh": "現在正在傳。北區國稅局 12/31 說，不會用 LINE 傳壓縮檔。想確認就打 165。國稅局的 0800-000-321 也可以問，但上班日才有人接，而且要用市話打。",
+        "en": "It is going round now. On 31 December the northern tax office said it never sends zip files over LINE. To check, call the 165 anti-scam line. The tax office line, 0800-000-321, also helps, but only on working days and only from a landline."
+      },
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社：國稅局說明",
+            "en": "CNA: the tax office (Chinese)"
+          },
+          "url": "https://www.cna.com.tw/news/ahel/202612310166.aspx"
+        },
+        {
+          "name": {
+            "zh": "中央社：資安署說明",
+            "en": "CNA: the cyber security agency (Chinese)"
+          },
+          "url": "https://www.cna.com.tw/news/ahel/202612290296.aspx"
+        },
+        {
+          "name": {
+            "zh": "中央社：查證電話",
+            "en": "CNA: the number to call (Chinese)"
+          },
+          "url": "https://www.cna.com.tw/news/ahel/202612295003.aspx"
+        },
+        {
+          "name": {
+            "zh": "中區國稅局：電話和上班時間",
+            "en": "National Taxation Bureau: phone and hours (Chinese)"
+          },
+          "url": "https://www.ntbca.gov.tw/"
+        },
+        {
+          "name": {
+            "zh": "自由財經：LINE 帳號怎麼救",
+            "en": "Liberty Times: saving your LINE account (Chinese)"
+          },
+          "url": "https://ec.ltn.com.tw/article/breakingnews/5686336"
+        }
+      ]
+    },
+    {
+      "id": "nhi",
+      "when": "today",
+      "for": "everyone",
+      "title": {
+        "zh": "剛看完病就收到「健保卡遭盜刷」簡訊，是假的",
+        "en": "“Your health card was misused”, right after a clinic visit: the text is fake"
+      },
+      "what": {
+        "zh": "有人看完病，馬上收到簡訊說健保卡被盜刷，要加 LINE 處理。健保署 12/31 說，這是假的。",
+        "en": "People leave the clinic and at once get a text saying their health insurance card was misused, with a LINE account to add. On 31 December the National Health Insurance agency said it is fake."
+      },
+      "who": {
+        "zh": "誰都可能收到。剛好看完病，會更容易相信。",
+        "en": "Anyone can get one. It is easier to believe when you have just seen a doctor."
+      },
+      "do": {
+        "zh": "不加 LINE、不點連結，刪掉。想確認就自己打健保署：市話 0800-030-598，手機 02-4128-678，上班日早上 9 點到下午 5 點。",
+        "en": "Do not add the account or tap the link. Delete it. To check, call the agency yourself: 0800-030-598 from a landline, 02-4128-678 from a mobile, 9 am to 5 pm on working days."
+      },
+      "why": {
+        "zh": "要繳費或退費，健保署只用三種方式找你：蓋了章的公文、號碼是 111 的簡訊、結尾是 @nhi.gov.tw 的 email。它的 email 裡不會有連結。",
+        "en": "About fees and refunds the agency only uses a stamped letter, a text from the number 111, or an email ending in @nhi.gov.tw. Its emails never carry links."
+      },
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社：健保署說明",
+            "en": "CNA: the agency (Chinese)"
+          },
+          "url": "https://www.cna.com.tw/news/ahel/202612310180.aspx"
+        }
+      ]
+    },
+    {
+      "id": "iphone",
+      "when": "today",
+      "for": "everyone",
+      "title": {
+        "zh": "FB、IG 叫你先更新 iPhone，是真的。到「設定」裡更新",
+        "en": "Facebook and Instagram asking you to update your iPhone is real. Do it in Settings"
+      },
+      "what": {
+        "zh": "Meta 說，iPhone、iPad 太久沒更新，只要打開有問題的網站就可能中毒，不用點任何東西。所以 FB、IG 可能會要你先更新手機，才讓你登入。",
+        "en": "Meta says malware is infecting iPhones and iPads on old software. Just opening a tampered website can be enough; nothing has to be tapped. So its apps may ask you to update the phone before you can log in."
+      },
+      "who": {
+        "zh": "系統不是最新的 iPhone、iPad。到「設定 → 一般 → 軟體更新」看有沒有新的，裝到沒有新的為止。想對版本：iPhone 11 以後的是 27.3.1，XS、XS Max、XR 是 18.7.13。",
+        "en": "Any iPhone or iPad not on the newest system. Look in Settings → General → Software Update and install until nothing new is left. To check the number: iPhone 11 and later, 27.3.1; XS, XS Max and XR, 18.7.13."
+      },
+      "do": {
+        "zh": "不要點訊息裡的連結，自己按「設定 → 一般 → 軟體更新」。只更新 FB、IG 沒有用，要更新的是手機。",
+        "en": "Do not tap a link in any message. Open Settings → General → Software Update yourself. Updating the Facebook or Instagram app does not help; it is the phone that needs it."
+      },
+      "why": {
+        "zh": "Apple 12/21 的更新也補了一個已經被拿來攻擊特定人的漏洞。它和 Meta 說的是不是同一件事，兩家都沒寫。不管是不是，都是更新手機。",
+        "en": "Apple's 21 December update also closed a hole already used against specific people. Neither company says whether it is the one Meta means. The step is the same: update the phone."
+      },
+      "date": "2026-12-21",
+      "sources": [
+        {
+          "name": {
+            "zh": "Meta 說明",
+            "en": "Meta"
+          },
+          "url": "https://www.meta.com/zh-tw/help/policies/2409034689909420/"
+        },
+        {
+          "name": {
+            "zh": "Apple：27.3.1",
+            "en": "Apple: 27.3.1"
+          },
+          "url": "https://support.apple.com/zh-tw/150281"
+        },
+        {
+          "name": {
+            "zh": "Apple：18.7.13",
+            "en": "Apple: 18.7.13"
+          },
+          "url": "https://support.apple.com/zh-tw/150283"
+        }
+      ]
+    },
+    {
+      "id": "papercut",
+      "when": "today",
+      "for": "it",
+      "title": {
+        "zh": "學校、公司管列印的 PaperCut，已經有人在攻擊",
+        "en": "PaperCut print servers are under attack"
+      },
+      "what": {
+        "zh": "PaperCut 是學校、公司管刷卡列印的軟體。原廠說，有些從外面網路連得到的 PaperCut 主機已經遭到攻擊，對方能在主機上跑自己的程式。",
+        "en": "PaperCut runs card printing and page quotas at schools and offices. The maker reports targeted attacks on servers reachable from the internet, ending with the attacker's code running on the server."
+      },
+      "who": {
+        "zh": "PaperCut NG、MF 每一版都要更新，Windows、Linux、Mac 都一樣。PaperCut Hive、Pocket 不受影響。",
+        "en": "Every version of PaperCut NG and MF, on Windows, Linux and macOS. Hive and Pocket are not affected."
+      },
+      "do": {
+        "zh": "26 版裝 26.0.8。25 版：Windows 裝 25.0.15；Linux、Mac 原廠建議直接升 26.0.8。24 版以前沒有補丁，要升到 26.0.8。還沒裝以前，先不要讓外面連得到它。",
+        "en": "On 26, install 26.0.8. On 25, install 25.0.15 on Windows; on Linux or macOS the maker recommends going straight to 26.0.8. There is no fix for 24 or earlier: move to 26.0.8. Until then, keep it off the internet."
+      },
+      "why": {
+        "zh": "原廠說更新前已經有少數主機被打，12/31 還沒確認有新的一波。美國 CISA 12/30 把 PaperCut 的 4 個洞列進「已經被拿來攻擊」的名單。",
+        "en": "The maker says a small number of servers were hit before the fix, and as of 31 December has not confirmed a new wave. On 30 December CISA listed four PaperCut holes as already exploited."
+      },
+      "date": "2026-12-29",
+      "sources": [
+        {
+          "name": {
+            "zh": "PaperCut 公告（英文）",
+            "en": "PaperCut"
+          },
+          "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+        },
+        {
+          "name": {
+            "zh": "CISA 名單（英文）",
+            "en": "CISA"
+          },
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        }
+      ]
+    },
+    {
+      "id": "jcic",
+      "when": "week",
+      "for": "everyone",
+      "title": {
+        "zh": "查到自己在外流名單裡：請銀行多確認一次是不是你，免費",
+        "en": "Found yourself in the leak? Ask banks to double-check it is you. It is free"
+      },
+      "what": {
+        "zh": "拿到戶籍資料的人，可能假冒你去貸款、開戶。聯徵中心是銀行查信用的地方，可以幫你加一行字，叫「註記」。以後有人用你的名字申請，銀行會看到這行字，多確認一次。",
+        "en": "Someone holding your household record could try to borrow or open an account as you. The Joint Credit Information Center, where banks look up credit records, can add a note to yours. When anyone applies in your name, the bank sees the note and checks again."
+      },
+      "who": {
+        "zh": "在 check.moda.gov.tw 查到自己在裡面的人。沒有在裡面，不用做。",
+        "en": "People who found themselves on check.moda.gov.tw. If you are not in it, there is nothing to do."
+      },
+      "do": {
+        "zh": "週一 1/4 起，早上 9 點到下午 5 點打聯徵中心 02-2316-3232，長輩可以打 02-2316-3288。問兩件事：給個資外洩的人用的註記開始辦了沒，要準備什麼。這是諮詢電話，真的要辦，走線上、臨櫃或郵寄。",
+        "en": "From Monday 4 January, 9 am to 5 pm, call the center on 02-2316-3232 (02-2316-3288 for older callers). Ask two things: is the note for data-leak victims open yet, and what do you need. The line only answers questions; you apply online, in person or by post."
+      },
+      "why": {
+        "zh": "不用今天做。金管會 12/31 說，會請聯徵中心加一個專門給個資外洩的選項，還沒上線。現在就能辦的是「核卡、核貸要確認是本人」，也免費；線上辦要有自然人憑證，就是報稅插讀卡機的那張卡，或軟體金融憑證；沒有就用臨櫃或郵寄。註記是提醒，不是鎖住。身分證字號也能免費換，但要自己一家一家去銀行改，先想清楚。",
+        "en": "Not urgent today. On 31 December the financial regulator said it will ask the center for an option made for data leaks; it is not up yet. What you can already add, also free, is a note asking banks to confirm it is you before approving a card or loan. Applying online needs a Citizen Digital Certificate card or a financial certificate; without one, go in person or by post. The note is a reminder, not a lock. You can also change your ID number for free, but then you must update every bank yourself, so think it over first."
+      },
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": {
+            "zh": "中央社：金管會說明",
+            "en": "CNA: the financial regulator (Chinese)"
+          },
+          "url": "https://www.cna.com.tw/news/afe/202612310278.aspx"
+        },
+        {
+          "name": {
+            "zh": "聯徵中心：註記",
+            "en": "Joint Credit Information Center (Chinese)"
+          },
+          "url": "https://www.jcic.org.tw/main_ch/report_2_7.aspx?dWlkPTE2NjAmcGlkPTQ3"
+        },
+        {
+          "name": {
+            "zh": "聯徵中心：線上註記",
+            "en": "the center: applying online (Chinese)"
+          },
+          "url": "https://www.jcic.org.tw/main_ch/report_2_8.aspx?dWlkPTE2NzY"
+        },
+        {
+          "name": {
+            "zh": "中央社：內政部：換身分證字號",
+            "en": "CNA: changing your ID number (Chinese)"
+          },
+          "url": "https://www.cna.com.tw/news/aipl/202612300198.aspx"
+        }
+      ]
+    },
+    {
+      "id": "claude-desktop",
+      "when": "week",
+      "for": "everyone",
+      "title": {
+        "zh": "電腦裝了 Claude 的人：把它更新。它曾經沒講清楚就收電腦的資料",
+        "en": "Claude on your computer collected device details without clear notice. Update the app"
+      },
+      "what": {
+        "zh": "Claude 是聊天的 AI。它的電腦版在 12/15 到 12/27，對不到一成的個人帳號收了電腦的資料：機器識別碼和序號（打亂後才送出）、硬體、系統、防毒、網路、國家，還有是不是公司在管的電腦。發現的人說，它查了 153 項、寫成 136 欄，還包括使用者的活動。公司 Anthropic 後來停掉，說那是抓假帳號的測試。",
+        "en": "Claude is an AI chat app. From 15 to 27 December its desktop version collected details of the computer on fewer than 10% of personal accounts: machine IDs and serial numbers (scrambled before sending), hardware, system, antivirus, network, country, and whether an employer manages it. The developer who found it counted 153 queries and 136 data fields, including user activity. Anthropic, the maker, has since ended it and called it a test to catch fake accounts."
+      },
+      "who": {
+        "zh": "在電腦上裝了 Claude、用個人帳號的人，免費和付費都算，在公司電腦上用個人帳號也算。公司的 Team、Enterprise 方案沒有做這個測試。手機 App 也有類似的程式碼，原廠說已經停了。",
+        "en": "Anyone with Claude on a computer and a personal account, free or paid, including a personal account on a work computer. Team and Enterprise plans were not in the test. The phone apps had similar code; the maker says it is switched off."
+      },
+      "do": {
+        "zh": "電腦上的 Claude 平常會自己更新。想確定，就自己打 claude.ai/download，下載最新版裝一次。更新由公司管的電腦，請管電腦的人更新；Linux 用 apt 裝的，在終端機打 sudo apt update && sudo apt upgrade。手機先不用做，等 App 有新版再更新。",
+        "en": "Claude on a computer normally updates itself. To be sure, type claude.ai/download yourself and install the newest version. If your company manages updates, ask IT; on Linux with apt, run sudo apt update && sudo apt upgrade. On a phone, nothing to do yet: update when a new version appears."
+      },
+      "why": {
+        "zh": "測試已經停了，更新是把留在電腦裡的程式碼拿掉。原廠說沒有讀聊天、文件和你打的字；收到的資料正在刪，法律要求留的除外。它也承認，寫進去的程式碼超過測試需要，本來可能碰得到更多資料。這些都是原廠自己說的，我們沒辦法替它確認。",
+        "en": "The test is over; the update removes the code left on your computer. The maker says it did not read chats, documents or anything typed, and is deleting what it collected, except where the law makes it keep some. It also admits the code went further than the test needed and could have reached more data. All of this is the maker's own account, and we cannot confirm it."
+      },
+      "note": {
+        "zh": "我們整理這份日報也用 Claude 幫忙，所以把這件事寫出來。",
+        "en": "We use Claude to help prepare this paper, so we are telling you about this one too."
+      },
+      "date": "2026-12-29",
+      "sources": [
+        {
+          "name": {
+            "zh": "Anthropic 公告（英文）",
+            "en": "Anthropic notice"
+          },
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+        },
+        {
+          "name": {
+            "zh": "The Verge（英文）",
+            "en": "The Verge"
+          },
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+        }
+      ]
+    },
+    {
+      "id": "unifi",
+      "when": "week",
+      "for": "it",
+      "title": {
+        "zh": "UniFi 的路由器、防火牆、監視器主機和 NAS，要更新系統",
+        "en": "UniFi routers, firewalls, video recorders and NAS need a system update"
+      },
+      "what": {
+        "zh": "Ubiquiti 12/30 補了 UniFi OS 的 10 個洞。其中一個（CVE-2026-162357），連得到這台設備的人，在某些情況下不用帳號密碼就進得去。",
+        "en": "On 30 December Ubiquiti fixed ten holes in UniFi OS. One of them (CVE-2026-162357) can, under certain conditions, let someone who can reach the device get in without a login."
+      },
+      "who": {
+        "zh": "公司、店面或家裡用 UniFi 的人：Dream Machine、Dream Router、Dream Wall、Cloud Gateway、Cloud Key、企業防火牆、監視器主機（NVR）、NAS、Express，還有自己架的 UniFi OS Server。",
+        "en": "Offices, shops and homes with UniFi: Dream Machine, Dream Router, Dream Wall, Cloud Gateway, Cloud Key, Enterprise Firewall, video recorders (NVR), NAS, Express, and self-hosted UniFi OS Server."
+      },
+      "do": {
+        "zh": "打開 UniFi 的管理畫面更新。大部分機型要到 6.1.13 以上；Express 7 要 5.2.18，Express 要 4.0.28，UniFi OS Server 要 6.0.27。",
+        "en": "Update from the UniFi console. Most models need 6.1.13 or later; Express 7 needs 5.2.18, Express 4.0.28, UniFi OS Server 6.0.27."
+      },
+      "why": {
+        "zh": "原廠公告沒有說已經有人在攻擊，CISA 名單上也還沒有，所以排「這週」。它管的是整個網路的大門，不要拖。",
+        "en": "The maker does not report attacks and it is not on the CISA list, so it goes under “this week”. Still, this box guards the front door of your whole network. Do not put it off."
+      },
+      "date": "2026-12-30",
+      "sources": [
+        {
+          "name": {
+            "zh": "Ubiquiti 公告（英文）",
+            "en": "Ubiquiti"
+          },
+          "url": "https://community.ui.com/releases/Security-Advisory-Bulletin-075/b532d872-07a2-4281-aa7a-c276010e5ee6"
+        }
+      ]
+    }
+  ],
+  "exploited": {
+    "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "added": "2026-12-30",
+    "list": [
+      {
+        "cve": "CVE-2026-149566",
+        "maker": "Broadcom",
+        "product": "VMware vCenter"
+      },
+      {
+        "cve": "CVE-2026-160616",
+        "maker": "PaperCut",
+        "product": "PaperCut NG/MF"
+      },
+      {
+        "cve": "CVE-2026-160618",
+        "maker": "PaperCut",
+        "product": "NG/MF"
+      },
+      {
+        "cve": "CVE-2026-160619",
+        "maker": "PaperCut",
+        "product": "MF"
+      },
+      {
+        "cve": "CVE-2026-94182",
+        "maker": "PaperCut",
+        "product": "PaperCut NG/MF"
+      },
+      {
+        "cve": "CVE-2026-107101",
+        "maker": "Trellix",
+        "product": "Trellix HX Console"
+      },
+      {
+        "cve": "CVE-2026-107105",
+        "maker": "Trellix",
+        "product": "Trellix HX Console"
+      },
+      {
+        "cve": "CVE-2026-13403",
+        "maker": "Trellix",
+        "product": "Trellix HX Console"
+      }
+    ]
+  }
+}

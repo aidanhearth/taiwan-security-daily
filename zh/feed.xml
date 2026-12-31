@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant-TW"><title>資安日報</title><subtitle>每天早上，台灣人要注意的幾件事</subtitle><id>https://daily.aidanhearth.com/zh/</id><link href="https://daily.aidanhearth.com/zh/"/><link rel="self" href="https://daily.aidanhearth.com/zh/feed.xml"/><updated>2027-01-01T00:00:00Z</updated><author><name>艾登承照資訊安全工作室</name></author>
+<entry><title>資安日報 2027-01-01</title><id>https://daily.aidanhearth.com/2027-01-01/zh/</id><link href="https://daily.aidanhearth.com/2027-01-01/zh/"/><updated>2027-01-01T00:00:00Z</updated><summary>連結和壓縮檔，誰傳來的都先不要點。自己打開官網，或打電話問。</summary><content type="text">戶籍資料有沒有外流，現在查得到了。自己打網址，不要等簡訊
+早上 8 點以後，打開手機的 Safari 或 Chrome，在最上面的網址列自己打 check.moda.gov.tw，不要用搜尋找。填身分證字號、姓名，生日選民國年。
+
+LINE 傳來「2027 年最新稅務審查通告」壓縮檔，朋友傳的也不要開
+不要下載。打一般電話（別用 LINE）告訴傳給你的人，他可能被盜了。下載了、還沒打開：直接刪掉。已經在電腦上打開：電腦先斷網路，用手機開 LINE 的「設定 → 我的帳號」，關掉「允許自其他裝置登入」，登出不認得的裝置，改密碼。再請懂電腦的人幫你掃毒。LINE 自己傳出去的檔案，長按看能不能收回，再告訴朋友別開。
+
+剛看完病就收到「健保卡遭盜刷」簡訊，是假的
+不加 LINE、不點連結，刪掉。想確認就自己打健保署：市話 0800-030-598，手機 02-4128-678，上班日早上 9 點到下午 5 點。
+
+FB、IG 叫你先更新 iPhone，是真的。到「設定」裡更新
+不要點訊息裡的連結，自己按「設定 → 一般 → 軟體更新」。只更新 FB、IG 沒有用，要更新的是手機。
+
+學校、公司管列印的 PaperCut，已經有人在攻擊
+26 版裝 26.0.8。25 版：Windows 裝 25.0.15；Linux、Mac 原廠建議直接升 26.0.8。24 版以前沒有補丁，要升到 26.0.8。還沒裝以前，先不要讓外面連得到它。
+
+查到自己在外流名單裡：請銀行多確認一次是不是你，免費
+週一 1/4 起，早上 9 點到下午 5 點打聯徵中心 02-2316-3232，長輩可以打 02-2316-3288。問兩件事：給個資外洩的人用的註記開始辦了沒，要準備什麼。這是諮詢電話，真的要辦，走線上、臨櫃或郵寄。
+
+電腦裝了 Claude 的人：把它更新。它曾經沒講清楚就收電腦的資料
+電腦上的 Claude 平常會自己更新。想確定，就自己打 claude.ai/download，下載最新版裝一次。更新由公司管的電腦，請管電腦的人更新；Linux 用 apt 裝的，在終端機打 sudo apt update &amp;&amp; sudo apt upgrade。手機先不用做，等 App 有新版再更新。
+
+UniFi 的路由器、防火牆、監視器主機和 NAS，要更新系統
+打開 UniFi 的管理畫面更新。大部分機型要到 6.1.13 以上；Express 7 要 5.2.18，Express 要 4.0.28，UniFi OS Server 要 6.0.27。</content></entry>
+</feed>
