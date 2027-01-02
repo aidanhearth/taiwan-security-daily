@@ -49,7 +49,7 @@ const T = {
     how: '這份日報怎麼來的',
     howText: '先看原廠和政府的公告，沒有的才看媒體。每一則後面都有原文，你可以自己核。整理的時候用了 AI 幫忙。只寫怎麼保護自己，不寫怎麼攻擊。',
     urgency: '「今天」是已經有人拿來攻擊、從外面就打得到的，或是正在騙人的。「這週」是嚴重，但還沒打到你門口。其他的，知道就好。',
-    take: '拿去用', takeText: '轉貼、印出來、翻成別的語言、改成你們公司或學校的版本，都可以，寫上出處就好。', data: '今天的資料檔', code: '程式和每一期都在 GitHub', feed: '訂閱 RSS', wrong: '哪裡寫錯，寫信告訴我們', old: '前幾期', no: (n: number) => `第 ${n} 期`,
+    take: '拿去用', takeText: '轉貼、印出來、翻成別的語言、改成你們公司或學校的版本，都可以，寫上出處就好。', data: '今天的資料檔', code: '程式和每一期都在 GitHub', feed: '訂閱 RSS', wrong: '哪裡寫錯，寫信告訴我們', old: '前幾期', other: '其他期', no: (n: number) => `第 ${n} 期`,
   },
   en: {
     html: 'en', name: 'Taiwan Security Daily', tag: 'What people in Taiwan should watch out for today', lead: (all: number, it: number) => `${all - it} things for everyone today${it ? `, ${it} for whoever runs IT` : ""}. One step each.`,
@@ -60,7 +60,7 @@ const T = {
     how: 'How this paper is made',
     howText: 'Makers and governments first, the press only when they have no page of their own. Every item links to its source so you can check it yourself. AI helped put it together. We write how to stay safe, never how to attack.',
     urgency: '“Today” means already used in attacks and reachable from outside, or a scam going round now. “This week” is serious but not yet at your door. The rest is good to know.',
-    take: 'Take it', takeText: 'Repost it, print it, translate it, or turn it into an edition for your own company, school or country. Just say where it came from.', data: 'Today’s data file', code: 'Code and every issue on GitHub', feed: 'RSS feed', wrong: 'Tell us what we got wrong', old: 'Earlier issues', no: (n: number) => `No. ${n}`,
+    take: 'Take it', takeText: 'Repost it, print it, translate it, or turn it into an edition for your own company, school or country. Just say where it came from.', data: 'Today’s data file', code: 'Code and every issue on GitHub', feed: 'RSS feed', wrong: 'Tell us what we got wrong', old: 'Earlier issues', other: 'Other issues', no: (n: number) => `No. ${n}`,
   },
 } as const;
 
@@ -148,7 +148,7 @@ ${groups
       <h2>${t.take}</h2><p>${t.takeText}</p>
       <ul><li><a href="${paper.code}">${t.code}</a></li><li><a href="${paper.url}/data/${w.date}.json">${t.data}</a></li><li><a href="${home(l)}feed.xml">${t.feed}</a></li></ul>
       <h2>${t.how}</h2><p>${t.howText}</p><p>${t.urgency}</p><p><a href="mailto:${paper.mail}">${t.wrong}</a></p>
-      ${issues.length > 1 ? `<h2>${t.old}</h2><ul>${issues.filter((o) => o !== w).slice(0, 30).map((o) => `<li><a href="${link(l, o)}">${long(o.date, l)}</a></li>`).join('')}</ul>` : ''}
+      ${issues.length > 1 ? `<h2>${issues.some((o) => o.date > w.date) ? t.other : t.old}</h2><ul>${issues.filter((o) => o !== w).slice(0, 30).map((o) => `<li><a href="${link(l, o)}">${long(o.date, l)}</a></li>`).join('')}</ul>` : ''}
       <p class="maker">${esc(paper.maker[l])}</p>
     </section>
   </div>
