@@ -1,0 +1,312 @@
+{
+  "date": "2027-01-02",
+  "issue": 2,
+  "remember": {
+    "zh": "手機收到的驗證碼，誰來要都不給。賣家、客服、警察來要，都一樣。",
+    "en": "A code sent to your phone is for you alone. Not for a seller, not for support, not for the police."
+  },
+  "items": [
+    {
+      "id": "jkopay",
+      "when": "today",
+      "for": "everyone",
+      "title": {
+        "zh": "網路買東西，說「訂單凍結，要實名認證」，還跟你要驗證碼：是假的",
+        "en": "“Your order is frozen, verify your identity”, then a request for a code: it is a scam"
+      },
+      "what": {
+        "zh": "有人在 Facebook 買地瓜，賣家傳連結說訂單被凍結，要「實名認證」，就是核對你是不是本人。接著有人用 LINE 找他，轉給一個「客服」。他把帳號和手機收到的驗證碼給了對方，對方就連上他的街口支付，轉走數十萬元。",
+        "en": "Someone buying sweet potatoes on Facebook was sent a link and told the order was frozen until they verified their identity. Then a stranger on LINE passed them to “customer service”. They gave away their account and the code texted to their phone. The other side got into their JKOPAY wallet and moved out several hundred thousand Taiwan dollars."
+      },
+      "who": {
+        "zh": "在 Facebook 或其他網站跟不認識的人買東西的人。聽到「凍結」「實名認證」「幫你轉客服」，就停下來。",
+        "en": "Anyone buying from strangers on Facebook or elsewhere online. Stop when you hear “frozen”, “verify your identity” or “let me transfer you to support”."
+      },
+      "do": {
+        "zh": "帳號、密碼、驗證碼，不給任何人，客服也不給。已經給了：馬上打 165 或 110。再打給被盜用的那一家（這次是街口）和你的銀行，請他們先停用那個帳號。客服電話看 App 裡面或卡片背面，不要用對方給的。對話和轉帳紀錄不要刪。",
+        "en": "Never give your account, password or a code to anyone, support staff included. Already gave it? Call 165, Taiwan's anti-scam line, or 110 right away. Then call the payment app that was taken over, here JKOPAY, and your bank, and ask them to freeze that account. Take the phone number from inside the app or the back of your card, never from the other side. Keep the chat and the transfer records."
+      },
+      "why": {
+        "zh": "1/1 才報出來的。接下來辦年貨、網購的人會變多。越早報案，錢追回來的機會越高。",
+        "en": "Reported on 1 January, and more people will soon be shopping for Lunar New Year. The sooner you report it, the better the chance of getting money back."
+      },
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": {
+            "zh": "太報：買地瓜遇假客服",
+            "en": "TaiSounds (Chinese)"
+          },
+          "url": "https://www.taisounds.com/news/content/96/318549"
+        },
+        {
+          "name": {
+            "zh": "165 打詐儀錶板",
+            "en": "165 anti-scam dashboard (Chinese)"
+          },
+          "url": "https://165dashboard.tw"
+        }
+      ]
+    },
+    {
+      "id": "invoice",
+      "when": "today",
+      "for": "everyone",
+      "title": {
+        "zh": "簡訊說「發票過期還能補領 10 萬」，是假的。過期就是不能領",
+        "en": "A text says you can still claim NT$100,000 on an expired receipt. You cannot; it is fake"
+      },
+      "what": {
+        "zh": "簡訊寫著「統一發票雲端載具特殊補領通知」，說你 115 年 5-6 月的發票中了 20 萬，過期了還能補領 10 萬，要加 LINE 辦。雲端載具就是存在手機條碼裡的發票。那個 LINE 用的是財政部官方帳號的頭貼，人是假的。",
+        "en": "The text claims your May–June 2026 e-receipt won NT$200,000 in the receipt lottery and that, though expired, NT$100,000 can still be paid if you add a LINE account. The account uses the Ministry of Finance's picture. It is not the ministry."
+      },
+      "who": {
+        "zh": "誰都可能收到，有在對發票的人更容易相信。",
+        "en": "Anyone can get it. People who check their receipts are more likely to believe it."
+      },
+      "do": {
+        "zh": "不加 LINE、不點連結，刪掉。想知道有沒有中獎，用「統一發票兌獎」App 查。想問人，打 165，或財政部電子發票平台 0800-521-988。",
+        "en": "Do not add the account or tap the link. Delete it. To see whether you won, use the ministry's receipt lottery app (統一發票兌獎). To ask a person, call 165 or the e-invoice line, 0800-521-988."
+      },
+      "why": {
+        "zh": "財政部說：過期的獎金不能打折補領，它也不會叫你加 LINE 領獎。真的財政部 LINE 帳號有藍色盾牌，只發消息，不會一對一跟你聊。",
+        "en": "The ministry says expired prizes cannot be claimed at a discount, and it never asks you to add a LINE account to collect one. Its real LINE account shows a blue shield, only sends out news, and does not chat one to one."
+      },
+      "date": "2026-12-29",
+      "sources": [
+        {
+          "name": {
+            "zh": "TVBS：財政部說明",
+            "en": "TVBS, quoting the ministry (Chinese)"
+          },
+          "url": "https://news.tvbs.com.tw/life/4072514"
+        },
+        {
+          "name": {
+            "zh": "三立：財政部說明",
+            "en": "SETN, quoting the ministry (Chinese)"
+          },
+          "url": "https://www.setn.com/news/1964158"
+        }
+      ]
+    },
+    {
+      "id": "line-phone",
+      "when": "today",
+      "for": "everyone",
+      "title": {
+        "zh": "LINE 開始刪沒設電話的舊帳號。要設定，只在 LINE 裡面按，不用點連結",
+        "en": "LINE is removing old accounts with no phone number. Fix it inside the app, never through a link"
+      },
+      "what": {
+        "zh": "以前只連 Facebook、一直沒有設電話號碼的 LINE 帳號，LINE 說過了 12/31 就會刪掉。12/28 它又說，設電話遇到困難的，在 12/31 前先連 Apple 或 Google 帳號，就不會被刪，之後還是要把電話補上。刪掉以後，貼圖、代幣和聊天紀錄都救不回來。",
+        "en": "LINE said that accounts connected only to Facebook, with no phone number, would be deleted after 31 December. On 28 December it added that people who had trouble setting a number could connect an Apple or Google account by then and keep the account, but should still add the number later. Once deleted, stickers, coins and chats cannot be recovered."
+      },
+      "who": {
+        "zh": "當年用 Facebook 註冊 LINE 的人。家裡長輩的手機也順便看一下。「電話號碼」那一格已經有你的號碼，就不用動。",
+        "en": "People who signed up to LINE with Facebook. Check older relatives' phones too. If your number is already there, there is nothing to do."
+      },
+      "do": {
+        "zh": "打開 LINE，先按下面的「主頁」，再按右上角的齒輪，按「我的帳號」，看「電話號碼」。空的就填你自己的號碼。這時候收到的驗證碼，自己填進 LINE 就好，不要傳給別人。幫家人弄，要用他的號碼；用到你的，你的 LINE 會失效。",
+        "en": "Open LINE, tap Home at the bottom, then the gear at the top right, then “My account”, and look at “Phone number”. If it is empty, enter your own number. Type the code you receive into LINE yourself and send it to nobody. When helping family, use their number. If you use yours, your own LINE account stops working."
+      },
+      "why": {
+        "zh": "期限過了，LINE 沒有說現在補設來不來得及。還打得開，就趕快設。LINE 說設定不需要開任何網頁。所以如果有人傳連結，說不驗證就刪帳號，不要點。",
+        "en": "The deadline has passed, and LINE has not said whether setting a number now still helps. If yours still opens, do it now. LINE says this never needs a web page, so if someone sends you a link saying “verify or lose your account”, do not tap it."
+      },
+      "date": "2026-12-28",
+      "sources": [
+        {
+          "name": {
+            "zh": "LINE 台灣官方公告",
+            "en": "LINE Taiwan (Chinese)"
+          },
+          "url": "https://line-tw-official.weblog.to/archives/35143316.html"
+        }
+      ]
+    },
+    {
+      "id": "asus",
+      "when": "week",
+      "for": "everyone",
+      "title": {
+        "zh": "華碩 239 款舊筆電不用丟。華碩改口了：下載一個小工具，清掉就能繼續用",
+        "en": "239 old ASUS laptops need not be thrown out. ASUS changed its advice: run one small tool and keep using it"
+      },
+      "what": {
+        "zh": "這些舊筆電的觸控板程式裡，有一個檔案有漏洞。華碩 12/9 原本建議不要再用這些筆電，很多新聞寫的是這個。12/31 下午台灣官網改了：用它的工具清掉那個檔案就好，觸控板照樣能用。",
+        "en": "One file in the touchpad software on these old laptops has a hole. On 9 December ASUS advised people to stop using the laptops, and many reports carried that. On the afternoon of 31 December its Taiwan site changed: remove the file with its tool and carry on. The touchpad still works."
+      },
+      "who": {
+        "zh": "用舊款華碩筆電的人，包括一部分 Zenbook、Transformer Book 和 ROG。型號在筆電底部的貼紙上，跟華碩那一頁的名單對一下。名單上沒有就不用做。",
+        "en": "Owners of older ASUS laptops, including some Zenbook, Transformer Book and ROG models. The model is on the sticker underneath. Compare it with the list on the ASUS page. Not on the list, nothing to do."
+      },
+      "do": {
+        "zh": "用那台筆電打開 asus.com/tw/support/faq/1057861，下載頁面上的移除工具，檔名最後是 ASGCoInstallerRemediation.zip。解壓縮，點兩下裡面的程式，照畫面做完。不熟電腦的，等家人在旁邊再弄，或上班日問華碩客服。",
+        "en": "On that laptop, open asus.com/tw/support/faq/1057861 and download the removal tool; the file name ends in ASGCoInstallerRemediation.zip. Unzip it, double-click the program inside and follow the screen. Not at ease with computers? Wait until someone can sit with you, or ask ASUS support on a working day."
+      },
+      "why": {
+        "zh": "不用趕今天。華碩說，這個漏洞不能直接從網路打進來，對方要先進得了你的電腦。只從華碩官網下載，別人傳給你的「修復工具」不要開。",
+        "en": "Not urgent today. ASUS says the hole cannot be used directly over the internet; an attacker must already be able to get into the laptop. Download only from ASUS, and do not open a “repair tool” someone sends you."
+      },
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": {
+            "zh": "華碩官方說明和工具",
+            "en": "ASUS: notice and tool (Chinese)"
+          },
+          "url": "https://www.asus.com/tw/support/faq/1057861/"
+        },
+        {
+          "name": {
+            "zh": "科技新報：兩度改口",
+            "en": "TechNews: how the advice changed (Chinese)"
+          },
+          "url": "https://infosecu.technews.tw/2027/01/01/asus-asgcoinstaller/"
+        }
+      ]
+    },
+    {
+      "id": "plaud",
+      "when": "week",
+      "for": "everyone",
+      "title": {
+        "zh": "用 Plaud 錄音筆的人：去信箱找一封信，看你的錄音有沒有被外人拿到",
+        "en": "Plaud voice recorder owners: look for one email, to learn whether an outsider got to your recordings"
+      },
+      "what": {
+        "zh": "Plaud 是會把錄音變成文字的 AI 錄音筆。它 12/15 發現有人進了它放檔案的雲端，12/31 確認，那個人開過一部分客戶的錄音、逐字稿和 AI 摘要。",
+        "en": "Plaud makes AI recorders that turn speech into text. On 15 December it found someone in the cloud storage where it keeps files. On 31 December it confirmed that this person accessed recordings, transcripts and AI summaries of some customers."
+      },
+      "who": {
+        "zh": "有 Plaud 帳號的人，沒買過的跳過。它沒有說有多少人、在哪些國家，所以台灣有沒有，現在不知道。",
+        "en": "Anyone with a Plaud account; skip this if you never bought one. It has not said how many people or which countries, so we do not know about Taiwan."
+      },
+      "do": {
+        "zh": "在信箱找 no-reply@plaud.ai 寄的信，垃圾信也看一下。也可以自己打開 security.plaud.ai/notice 登入看說明。再到 Plaud 的帳號設定，打開「兩步驟驗證」，免費。公司的 Team 帳號，上班日問管理的人。",
+        "en": "Look in your mailbox, spam included, for an email from no-reply@plaud.ai. You can also open security.plaud.ai/notice yourself and sign in for more answers. Then turn on two-step verification in your Plaud account settings; it is free. On a company Team account, ask your administrator on a working day."
+      },
+      "why": {
+        "zh": "信是分批寄的，還沒收到，不代表沒事。Plaud 說洞補好了，目前沒有發現資料被拿去亂用，它也不會跟你要密碼或驗證碼。我們建議，錄過開會、看診的人先查。",
+        "en": "The emails go out in batches, so not having one yet does not clear you. Plaud says the gap is closed, that it has seen no misuse so far, and that it will never ask for your password or a code. Our advice: if you recorded meetings or doctor visits, check first."
+      },
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": {
+            "zh": "Plaud 公告（英文）",
+            "en": "Plaud notice"
+          },
+          "url": "https://security.plaud.ai/notice"
+        }
+      ]
+    },
+    {
+      "id": "claude-titles",
+      "when": "week",
+      "for": "everyone",
+      "title": {
+        "zh": "Anthropic 把 Claude 的聊天標題傳給別家公司，傳了兩年半，有些人的手機位置也可能傳了。更新、重開",
+        "en": "Anthropic sent Claude chat titles to another company for two and a half years, and possibly some phone locations. Update and restart it"
+      },
+      "what": {
+        "zh": "Claude 是聊天的 AI，做它的公司叫 Anthropic。外媒報導，有研究員先發現，Claude 電腦版會把使用者的資料傳給外面一家抓詐騙的公司。Anthropic 也公布，它最近發現自己傳錯了：聊天、專案和作品的標題，傳給了幫它抓假帳號的公司 Sift。標題多半是 AI 取的短句，有時會一字不差引用你打的話，你自己改過的標題也在裡面。如果你點過「打開就幫你填好問題」的連結，網址裡的問題也可能傳了。",
+        "en": "Claude is an AI chat app made by Anthropic. Press reports say a researcher first found that its desktop app was passing user data to an outside anti-fraud company. Anthropic has now said it recently discovered a mistake of its own: it had sent the titles of chats, projects and artifacts to Sift, which helps it catch fake accounts. Most titles are short summaries written by the AI, but some quote what you typed word for word, and titles you edited are included. If you opened Claude from a link that filled in a question for you, that question may have gone too."
+      },
+      "who": {
+        "zh": "沒用過 Claude 的跳過。2024 年 6 月到 2026 年 12 月，在網頁或電腦版用過的人，免費、付費、公司方案都算。在網頁或電腦版裡用 Claude Code（2026 年 1 月起）、Claude Duet（2026 年 9 月起）的也算。手機位置，是開過定位、用 2025 年 9 月到 2026 年 7 月間出的手機 App 的人，有一部分可能傳了。在終端機用 Claude Code 的，標題沒有傳。",
+        "en": "Skip this if you never used Claude. Anyone who used it on the web or the desktop app between June 2024 and December 2026, on any plan, free, paid or company. That includes Claude Code (from January 2026) and Claude Duet (from September 2026) inside the web or desktop app. Location may have gone for some people who allowed it on phone apps released between September 2025 and July 2026. Titles were not sent from Claude Code in the terminal."
+      },
+      "do": {
+        "zh": "手機：到 App Store 或 Google Play 更新 Claude，要 1.260709 以上。網頁：重新整理。電腦版：整個關掉再打開。",
+        "en": "Phone: update Claude in the App Store or Google Play, to 1.260709 or later. Web: refresh the page. Desktop app: quit it and open it again."
+      },
+      "why": {
+        "zh": "更新是讓它不要再傳，已經傳出去的要等對方刪。Anthropic 說完整的對話沒有傳，Sift 向它保證沒有拿標題去訓練 AI，也正在刪。它還在查有沒有傳錯別的，也在查其他合作的公司。這些是原廠自己說的，我們沒辦法替它確認。這跟 1/1 那期寫的「收電腦資料」是兩件事，兩件都要更新。",
+        "en": "Updating stops more from going; what was already sent has to be deleted at the other end. Anthropic says full conversations were not sent, that Sift has assured it the titles were not used to train AI, and that deletion is under way. It is still looking for other data sent by mistake, and is checking its other suppliers. All of this is the maker's own account, and we cannot confirm it. This is separate from the device data in our 1 January issue. Both need the update."
+      },
+      "note": {
+        "zh": "我們整理這份日報也用 Claude 幫忙，所以這一件也寫出來。",
+        "en": "We use Claude to help prepare this paper, so we are telling you about this one too."
+      },
+      "date": "2027-01-01",
+      "sources": [
+        {
+          "name": {
+            "zh": "Anthropic 說明（英文）",
+            "en": "Anthropic notice"
+          },
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "name": {
+            "zh": "SiliconANGLE：研究員先發現（英文）",
+            "en": "SiliconANGLE: the researcher's report"
+          },
+          "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-desktop",
+      "when": "week",
+      "for": "it",
+      "title": {
+        "zh": "寫程式的人：ChatGPT 電腦版把你還沒交出去的程式碼傳回了 OpenAI，關掉隱私設定也一樣",
+        "en": "Developers: ChatGPT Desktop sent uncommitted code to OpenAI, even with the privacy switches off"
+      },
+      "what": {
+        "zh": "資安公司 Mooth 12/31 公布實測：在 Git 專案的資料夾裡用 ChatGPT 電腦版，就算只打一句「hi」，還沒 commit 的修改、沒有寫進 .gitignore 的檔案，都會傳回 OpenAI，每次最多 1 MB。用別的編輯器改的也算。「不拿去訓練」和「不收使用資料」兩個開關都關了，還是會傳。",
+        "en": "Security company Mooth published its tests on 31 December: use ChatGPT Desktop inside a Git project folder, type just “hi”, and uncommitted changes and files not covered by .gitignore are sent to OpenAI, up to 1 MB each time. Edits made in other editors count too. It happened even with both privacy switches, training and usage data, turned off."
+      },
+      "who": {
+        "zh": "在 Mac 或 Linux 上用 ChatGPT 電腦版寫程式的人，Free、Plus、Pro 和一般的 Team 方案都算。Windows 還沒有公開的測試，不要當作沒事。有「零資料保留」的企業方案、單獨的 Codex 指令工具，還有電腦版改用 API 金鑰的人，不受影響。",
+        "en": "People who code with ChatGPT Desktop on macOS or Linux, on Free, Plus, Pro and ordinary Team plans. No public test covers Windows yet, so do not assume it is safe. Enterprise plans with zero data retention, the standalone Codex command-line tool, and the desktop app used with an API key are not affected."
+      },
+      "do": {
+        "zh": "先把 ChatGPT 電腦版更新到最新。不能外流的專案，Mooth 建議改用單獨的 Codex 指令工具，或電腦版的 API 金鑰模式，再檢查 .gitignore 有沒有寫齊。2026 年 6 月以後在它裡面開過的專案，如果放著密碼或金鑰的檔案，例如 .env.local，我們建議換一把新的。",
+        "en": "Update ChatGPT Desktop first. For projects that must not leak, Mooth advises the standalone Codex command-line tool or the desktop app in API key mode, and checking that .gitignore covers everything it should. If a project you opened in it since June 2026 held a file with passwords or keys, such as .env.local, we suggest replacing them."
+      },
+      "why": {
+        "zh": "OpenAI 的主管承認，這是 2026 年 6 月的更新帶進來的錯，說已經停掉，資料沒有拿去用。外媒也寫，傳上去的資料已經移除。這些是原廠自己說的，我們沒辦法替它確認。",
+        "en": "An OpenAI executive acknowledged the bug, which came with a June 2026 update, and says the upload is switched off and the data was not used. Press reports add that the uploaded data has been removed. All of this is the maker's own account, and we cannot confirm it."
+      },
+      "date": "2026-12-31",
+      "sources": [
+        {
+          "name": {
+            "zh": "Mooth 的研究（英文）",
+            "en": "Mooth"
+          },
+          "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+        },
+        {
+          "name": {
+            "zh": "iThome",
+            "en": "iThome (Chinese)"
+          },
+          "url": "https://www.ithome.com.tw/news/181859"
+        },
+        {
+          "name": {
+            "zh": "SiliconANGLE（英文）",
+            "en": "SiliconANGLE"
+          },
+          "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/"
+        }
+      ]
+    }
+  ],
+  "exploited": {
+    "source": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "added": "2026-12-31",
+    "list": [
+      {
+        "cve": "CVE-2026-160777",
+        "maker": "Halo Service Solutions",
+        "product": "HaloPSA"
+      }
+    ]
+  }
+}

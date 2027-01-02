@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant-TW"><title>資安日報</title><subtitle>每天早上，台灣人要注意的幾件事</subtitle><id>https://daily.aidanhearth.com/zh/</id><link href="https://daily.aidanhearth.com/zh/"/><link rel="self" href="https://daily.aidanhearth.com/zh/feed.xml"/><updated>2027-01-01T00:00:00Z</updated><author><name>艾登承照資訊安全工作室</name></author>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-Hant-TW"><title>資安日報</title><subtitle>每天早上，台灣人要注意的幾件事</subtitle><id>https://daily.aidanhearth.com/zh/</id><link href="https://daily.aidanhearth.com/zh/"/><link rel="self" href="https://daily.aidanhearth.com/zh/feed.xml"/><updated>2027-01-02T00:00:00Z</updated><author><name>艾登承照資訊安全工作室</name></author>
+<entry><title>資安日報 2027-01-02</title><id>https://daily.aidanhearth.com/2027-01-02/zh/</id><link href="https://daily.aidanhearth.com/2027-01-02/zh/"/><updated>2027-01-02T00:00:00Z</updated><summary>手機收到的驗證碼，誰來要都不給。賣家、客服、警察來要，都一樣。</summary><content type="text">網路買東西，說「訂單凍結，要實名認證」，還跟你要驗證碼：是假的
+帳號、密碼、驗證碼，不給任何人，客服也不給。已經給了：馬上打 165 或 110。再打給被盜用的那一家（這次是街口）和你的銀行，請他們先停用那個帳號。客服電話看 App 裡面或卡片背面，不要用對方給的。對話和轉帳紀錄不要刪。
+
+簡訊說「發票過期還能補領 10 萬」，是假的。過期就是不能領
+不加 LINE、不點連結，刪掉。想知道有沒有中獎，用「統一發票兌獎」App 查。想問人，打 165，或財政部電子發票平台 0800-521-988。
+
+LINE 開始刪沒設電話的舊帳號。要設定，只在 LINE 裡面按，不用點連結
+打開 LINE，先按下面的「主頁」，再按右上角的齒輪，按「我的帳號」，看「電話號碼」。空的就填你自己的號碼。這時候收到的驗證碼，自己填進 LINE 就好，不要傳給別人。幫家人弄，要用他的號碼；用到你的，你的 LINE 會失效。
+
+華碩 239 款舊筆電不用丟。華碩改口了：下載一個小工具，清掉就能繼續用
+用那台筆電打開 asus.com/tw/support/faq/1057861，下載頁面上的移除工具，檔名最後是 ASGCoInstallerRemediation.zip。解壓縮，點兩下裡面的程式，照畫面做完。不熟電腦的，等家人在旁邊再弄，或上班日問華碩客服。
+
+用 Plaud 錄音筆的人：去信箱找一封信，看你的錄音有沒有被外人拿到
+在信箱找 no-reply@plaud.ai 寄的信，垃圾信也看一下。也可以自己打開 security.plaud.ai/notice 登入看說明。再到 Plaud 的帳號設定，打開「兩步驟驗證」，免費。公司的 Team 帳號，上班日問管理的人。
+
+Anthropic 把 Claude 的聊天標題傳給別家公司，傳了兩年半，有些人的手機位置也可能傳了。更新、重開
+手機：到 App Store 或 Google Play 更新 Claude，要 1.260709 以上。網頁：重新整理。電腦版：整個關掉再打開。
+
+寫程式的人：ChatGPT 電腦版把你還沒交出去的程式碼傳回了 OpenAI，關掉隱私設定也一樣
+先把 ChatGPT 電腦版更新到最新。不能外流的專案，Mooth 建議改用單獨的 Codex 指令工具，或電腦版的 API 金鑰模式，再檢查 .gitignore 有沒有寫齊。2026 年 6 月以後在它裡面開過的專案，如果放著密碼或金鑰的檔案，例如 .env.local，我們建議換一把新的。</content></entry>
 <entry><title>資安日報 2027-01-01</title><id>https://daily.aidanhearth.com/2027-01-01/zh/</id><link href="https://daily.aidanhearth.com/2027-01-01/zh/"/><updated>2027-01-01T00:00:00Z</updated><summary>連結和壓縮檔，誰傳來的都先不要點。自己打開官網，或打電話問。</summary><content type="text">戶籍資料有沒有外流，現在查得到了。自己打網址，不要等簡訊
 早上 8 點以後，打開手機的 Safari 或 Chrome，在最上面的網址列自己打 check.moda.gov.tw，不要用搜尋找。填身分證字號、姓名，生日選民國年。
 

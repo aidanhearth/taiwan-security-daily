@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><title>Taiwan Security Daily</title><subtitle>What people in Taiwan should watch out for today</subtitle><id>https://daily.aidanhearth.com/</id><link href="https://daily.aidanhearth.com/"/><link rel="self" href="https://daily.aidanhearth.com/feed.xml"/><updated>2027-01-01T00:00:00Z</updated><author><name>Aidan Hearth Cybersecurity Studio</name></author>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><title>Taiwan Security Daily</title><subtitle>What people in Taiwan should watch out for today</subtitle><id>https://daily.aidanhearth.com/</id><link href="https://daily.aidanhearth.com/"/><link rel="self" href="https://daily.aidanhearth.com/feed.xml"/><updated>2027-01-02T00:00:00Z</updated><author><name>Aidan Hearth Cybersecurity Studio</name></author>
+<entry><title>Taiwan Security Daily 2027-01-02</title><id>https://daily.aidanhearth.com/2027-01-02/</id><link href="https://daily.aidanhearth.com/2027-01-02/"/><updated>2027-01-02T00:00:00Z</updated><summary>A code sent to your phone is for you alone. Not for a seller, not for support, not for the police.</summary><content type="text">“Your order is frozen, verify your identity”, then a request for a code: it is a scam
+Never give your account, password or a code to anyone, support staff included. Already gave it? Call 165, Taiwan's anti-scam line, or 110 right away. Then call the payment app that was taken over, here JKOPAY, and your bank, and ask them to freeze that account. Take the phone number from inside the app or the back of your card, never from the other side. Keep the chat and the transfer records.
+
+A text says you can still claim NT$100,000 on an expired receipt. You cannot; it is fake
+Do not add the account or tap the link. Delete it. To see whether you won, use the ministry's receipt lottery app (統一發票兌獎). To ask a person, call 165 or the e-invoice line, 0800-521-988.
+
+LINE is removing old accounts with no phone number. Fix it inside the app, never through a link
+Open LINE, tap Home at the bottom, then the gear at the top right, then “My account”, and look at “Phone number”. If it is empty, enter your own number. Type the code you receive into LINE yourself and send it to nobody. When helping family, use their number. If you use yours, your own LINE account stops working.
+
+239 old ASUS laptops need not be thrown out. ASUS changed its advice: run one small tool and keep using it
+On that laptop, open asus.com/tw/support/faq/1057861 and download the removal tool; the file name ends in ASGCoInstallerRemediation.zip. Unzip it, double-click the program inside and follow the screen. Not at ease with computers? Wait until someone can sit with you, or ask ASUS support on a working day.
+
+Plaud voice recorder owners: look for one email, to learn whether an outsider got to your recordings
+Look in your mailbox, spam included, for an email from no-reply@plaud.ai. You can also open security.plaud.ai/notice yourself and sign in for more answers. Then turn on two-step verification in your Plaud account settings; it is free. On a company Team account, ask your administrator on a working day.
+
+Anthropic sent Claude chat titles to another company for two and a half years, and possibly some phone locations. Update and restart it
+Phone: update Claude in the App Store or Google Play, to 1.260709 or later. Web: refresh the page. Desktop app: quit it and open it again.
+
+Developers: ChatGPT Desktop sent uncommitted code to OpenAI, even with the privacy switches off
+Update ChatGPT Desktop first. For projects that must not leak, Mooth advises the standalone Codex command-line tool or the desktop app in API key mode, and checking that .gitignore covers everything it should. If a project you opened in it since June 2026 held a file with passwords or keys, such as .env.local, we suggest replacing them.</content></entry>
 <entry><title>Taiwan Security Daily 2027-01-01</title><id>https://daily.aidanhearth.com/2027-01-01/</id><link href="https://daily.aidanhearth.com/2027-01-01/"/><updated>2027-01-01T00:00:00Z</updated><summary>Whoever sent it, leave the link and the zip alone. Open the official site yourself, or call and ask.</summary><content type="text">You can now check whether your household record leaked. Type the address yourself; no text is coming
 After 8 am, open your browser and type check.moda.gov.tw into the address bar yourself. Do not search for it. Enter your ID number and name, and pick your birthday by ROC year (1966 is 55).
 
